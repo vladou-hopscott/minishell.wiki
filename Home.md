@@ -30,11 +30,11 @@ https://csnotes.medium.com/pipex-tutorial-42-project-4469f5dd5901
 
 ### (open, read, close)
 
-### fork, 
-### wait, 
-### waitpid, 
-### wait3, 
-### wait4, 
+### fork
+### wait
+### waitpid
+### wait3
+### wait4
 ### signal,
 ### sigaction, 
 ### sigemptyset, 
