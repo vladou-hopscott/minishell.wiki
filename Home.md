@@ -13,7 +13,7 @@ https://csnotes.medium.com/pipex-tutorial-42-project-4469f5dd5901
 
 ## Subject
 
-* readline = gnl = char *readline (const char *prompt);
+### readline = gnl = char *readline (const char *prompt);
 * rl_clear_history, 
 * rl_on_new_line,
 * rl_replace_line, 
