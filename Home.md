@@ -15,7 +15,7 @@ https://csnotes.medium.com/pipex-tutorial-42-project-4469f5dd5901
 
 ### readline
 
-DESCRIPTION         top
+DESCRIPTION
        readline will read a line from the terminal and return it, using
        prompt as a prompt.  If prompt is NULL or the empty string, no
        prompt is issued.  The line returned is allocated with malloc(3);
@@ -30,7 +30,8 @@ DESCRIPTION         top
        This manual page describes only the most basic use of readline.
        Much more functionality is available; see The GNU Readline
        Library and The GNU History Library for additional information.
-RETURN VALUE         top
+
+RETURN VALUE 
        readline returns the text of the line read.  A blank line returns
        the empty string.  If EOF is encountered while reading a line,
        and the line is empty, NULL is returned.  If an EOF is read with
