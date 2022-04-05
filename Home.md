@@ -16,7 +16,7 @@ https://csnotes.medium.com/pipex-tutorial-42-project-4469f5dd5901
 ### readline
 
 DESCRIPTION
-       readline will read a line from the terminal and return it, using
+>        readline will read a line from the terminal and return it, using
        prompt as a prompt.  If prompt is NULL or the empty string, no
        prompt is issued.  The line returned is allocated with malloc(3);
        the caller must free it when finished.  The line returned has the
