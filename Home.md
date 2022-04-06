@@ -127,6 +127,8 @@ https://csnotes.medium.com/pipex-tutorial-42-project-4469f5dd5901
 
 * If the calling process is privileged (i.e., its real UID is zero), then an X_OK check is successful for a regular file if execute permission is enabled for any of the file owner, group, or other.
 
+* Return Value -> On success (all requested permissions granted), zero is returned. On error (at least one bit in mode asked for a permission that is denied, or some other error occurred), -1 is returned, and errno is set appropriately.
+
 ### (open, read, close)
 
 ### fork
