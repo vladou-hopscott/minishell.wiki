@@ -4,7 +4,7 @@
 2. Converts string -> "Command Table" data structure
 3. Command Table stores commands to be executed in order
 
-# Lexical Analysis - Lexer
+# Lexical Analysis / Lexer / Tokenization
 
 https://en.wikipedia.org/wiki/Lexical_analysis
 
