@@ -34,10 +34,6 @@ https://csnotes.medium.com/pipex-tutorial-42-project-4469f5dd5901
 
 * char *readline (const char *prompt);
 
-#include <stdio.h>
-#include <readline/readline.h>
-#include <readline/history.h>
-
 * gnl -> https://tiswww.case.edu/php/chet/readline/readline.html -> https://web.mit.edu/gnu/doc/html/rlman_2.html
 
 
