@@ -188,10 +188,15 @@ Return Value -> On success, the PID of the child process is returned in the pare
 
 * If a child has already changed state, then these calls return immediately. Otherwise they block until either a child changes state or a signal handler interrupts the call (assuming that system calls are not automatically restarted using the SA_RESTART flag of sigaction(2)). In the remainder of this page, a child whose state has changed and which has not yet been waited upon by one of these system calls is termed waitable.
 
+* Return Value -> wait(): on success, returns the process ID of the terminated child; on error, -1 is returned.
+
 ### waitpid
 
 * pid_t waitpid(pid_t pid, int *status, int options);
 
+* Return Value -> waitpid(): on success, returns the process ID of the child whose state has changed; if WNOHANG was specified and one or more child(ren) specified by pid exist, but have not yet changed state, then 0 is returned. On error, -1 is returned.
+
+* If WNOHANG was specified in options and there were no children in a waitable state, then waitid() returns 0 immediately and the state of the siginfo_t structure pointed to by infop is unspecified. To distinguish this case from that where a child was in a waitable state, zero out the si_pid field before the call and check for a nonzero value in this field after the call returns.
 
        wait() and waitpid()
 
@@ -220,10 +225,34 @@ Return Value -> On success, the PID of the child process is returned in the pare
 
        meaning wait for the child whose process ID is equal to the value of pid.
 
-### wait3
+### wait3, wait4
 
+* pid_t wait3(int *status, int options, struct rusage *rusage);
 
-### wait4
+* pid_t wait4(pid_t pid, int *status, int options, struct rusage *rusage);
+
+* These functions are obsolete; use waitpid(2) or waitid(2) in new programs.
+
+* The wait3() and wait4() system calls are similar to waitpid(2), but additionally return resource usage information about the child in the structure pointed to by rusage.
+
+       Other than the use of the rusage argument, the following wait3() call:
+
+              wait3(status, options, rusage);
+
+              is equivalent to:
+
+              waitpid(-1, status, options);
+
+       Similarly, the following wait4() call:
+
+              wait4(pid, status, options, rusage);
+
+              is equivalent to:
+
+              waitpid(pid, status, options);
+
+       In other words, wait3() waits of any child, while wait4() can be used to select a specific child, or children, on which to wait. 
+
 ### signal,
 ### sigaction, 
 ### sigemptyset, 
