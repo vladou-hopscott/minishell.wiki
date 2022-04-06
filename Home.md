@@ -182,9 +182,43 @@ Return Value -> On success, the PID of the child process is returned in the pare
 
 ### wait
 
+* pid_t wait(int *status);
+
+* All of these system calls are used to wait for state changes in a child of the calling process, and obtain information about the child whose state has changed. A state change is considered to be: the child terminated; the child was stopped by a signal; or the child was resumed by a signal. In the case of a terminated child, performing a wait allows the system to release the resources associated with the child; if a wait is not performed, then the terminated child remains in a "zombie" state (see NOTES below).
+
+* If a child has already changed state, then these calls return immediately. Otherwise they block until either a child changes state or a signal handler interrupts the call (assuming that system calls are not automatically restarted using the SA_RESTART flag of sigaction(2)). In the remainder of this page, a child whose state has changed and which has not yet been waited upon by one of these system calls is termed waitable.
 
 ### waitpid
 
+* pid_t waitpid(pid_t pid, int *status, int options);
+
+
+       wait() and waitpid()
+
+       The wait() system call suspends execution of the calling process until one of its children terminates. 
+       The call wait(&status) is equivalent to:
+
+       waitpid(-1, &status, 0);
+
+       The waitpid() system call suspends execution of the calling process until a child specified by pid argument has changed state. 
+       By default, waitpid() waits only for terminated children, but this behavior is modifiable via the options argument, as described below.
+       The value of pid can be:
+
+              < -1
+
+       meaning wait for any child process whose process group ID is equal to the absolute value of pid.
+
+              -1
+
+       meaning wait for any child process.
+
+              0
+
+       meaning wait for any child process whose process group ID is equal to that of the calling process.
+
+              > 0
+
+       meaning wait for the child whose process ID is equal to the value of pid.
 
 ### wait3
 
