@@ -14,6 +14,8 @@ https://github.com/iciamyplant/Minishell
 
 https://www.lamsade.dauphine.fr/~bnegrevergne/ens/Unix/static/projet.pdf
 
+Vidéo 42 introduction projet minishell : https://elearning.intra.42.fr/notions/minishell/subnotions/minishell/videos/introduction-0b4c7dd3-678b-4c3b-8400-cc0da0f52bb7
+
 ### Les redirections | < > << >>
 
 Maîtriser les redirections Bash : https://putaindecode.io/articles/maitriser-les-redirections-shell/
