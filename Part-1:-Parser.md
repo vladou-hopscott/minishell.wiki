@@ -14,6 +14,8 @@ LExer by hand: https://stackoverflow.com/questions/5491775/how-to-write-a-shell-
 
 Explains basics - flick through: https://www.youtube.com/watch?v=TG0qRDrUPpA&ab_channel=AndyBalaam
 
-GReat details on how tokens are used in compilers - good video : https://www.youtube.com/watch?v=eF9qWbuQLuw&ab_channel=Bisqwit
+Great details on how tokens are used in compilers - good video : https://www.youtube.com/watch?v=eF9qWbuQLuw&ab_channel=Bisqwit
 
 13:45 - parser func
+
+Great video explaining parse trees - https://www.youtube.com/watch?v=QXjU9qTsYCc&ab_channel=FrameofEssence
