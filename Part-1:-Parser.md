@@ -9,3 +9,5 @@
 What is a lexer : https://en.wikipedia.org/wiki/Lexical_analysis
 
 Tokens with lexers : https://www.univ-orleans.fr/lifo/Members/Mirian.Halfeld/Cours/TLComp/l3-0708-LexA.pdf
+
+LExer by hand: https://stackoverflow.com/questions/5491775/how-to-write-a-shell-lexer-by-hand
