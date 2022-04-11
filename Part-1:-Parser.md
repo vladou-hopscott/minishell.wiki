@@ -21,3 +21,6 @@ Great details on how tokens are used in compilers - good video : https://www.you
 Great video explaining parse trees - https://www.youtube.com/watch?v=QXjU9qTsYCc&ab_channel=FrameofEssence
 
 How to build a parser from scratch series - https://www.youtube.com/watch?v=4m7ubrdbWQU&list=PLGNbPb3dQJ_5FTPfFIg28UxuMpu7k0eT4&ab_channel=DmitrySoshnikov
+
+### Finite state machine
+- What it is : https://isaaccomputerscience.org/concepts/dsa_toc_fsm?examBoard=all&stage=all
