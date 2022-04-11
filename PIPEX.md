@@ -27,3 +27,10 @@
 // 	F_OK	0		/* Test for existence.  */
 
 // http://codewiki.wikidot.com/c:system-calls:open
+
+=========================================
+
+./pipex infile "grep H" "wc -w" outfile -> 5 IN FILE
+
+➜  pipex git:(pipes) ✗ < infile grep H | wc -w       
+5
