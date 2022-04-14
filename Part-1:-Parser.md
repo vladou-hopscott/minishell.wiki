@@ -53,3 +53,4 @@ The special parameters ‘*’ and ‘@’ have special meaning when in double q
 
 ### Documentation
 - tableau recap d'amyplant (attention pas sur que tout soit juste ni requis) : https://github.com/iciamyplant/Minishell#quotes
+- Regles d'utilisation des quotes : https://github.com/vportens/minishell#11-quote-close-quoting-rules
