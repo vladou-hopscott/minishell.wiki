@@ -25,6 +25,10 @@ How to build a parser from scratch series - https://www.youtube.com/watch?v=4m7u
 ### Finite state machine
 - What it is : https://isaaccomputerscience.org/concepts/dsa_toc_fsm?examBoard=all&stage=all
 
+## Separators
+
+Only process `| < > << >>` NOT `;`
+
 ## Quotes
 
 ### Required in subject
@@ -34,6 +38,7 @@ How to build a parser from scratch series - https://www.youtube.com/watch?v=4m7u
 characters in the quoted sequence.
 - Your shell should Handle " (double quote) which should prevent the shell from interpreting the meta-
 characters in the quoted sequence except for $ (dollar sign).
+- DONT HANDLE `\`
 
 ### Bash man
 
