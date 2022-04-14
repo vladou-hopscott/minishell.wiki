@@ -24,3 +24,19 @@ How to build a parser from scratch series - https://www.youtube.com/watch?v=4m7u
 
 ### Finite state machine
 - What it is : https://isaaccomputerscience.org/concepts/dsa_toc_fsm?examBoard=all&stage=all
+
+## Quotes
+
+### Required in subject
+
+- Your shell should not interpret unclosed quotes => so how should we handle unclosed quotes ?
+- Your shell should Handle ’ (single quote) which should prevent the shell from interpreting the meta-
+characters in the quoted sequence.
+- Your shell should Handle " (double quote) which should prevent the shell from interpreting the meta-
+characters in the quoted sequence except for $ (dollar sign).
+
+### Bash man
+
+There are three quoting mechanisms: the escape character, single quotes, and double quotes.
+
+- the escape character : A non-quoted backslash ‘\’ is the Bash escape character. ==> on s'en occupe pas ?
