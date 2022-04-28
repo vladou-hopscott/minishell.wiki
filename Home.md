@@ -4,6 +4,10 @@ Welcome to the minishell wiki!
 
 ## Minishell docs
 
+### Shell Command Language
+
+https://pubs.opengroup.org/onlinepubs/9699919799/idx/shell.html?fbclid=IwAR1bLxjKo60t3dmsqpSop76TcxuQEBtATU-txE-gCvYU1tiI_-T14xTUgY8
+
 ### Découpage des étapes du projet
 
 https://harm-smits.github.io/42docs/projects/minishell
