@@ -34,5 +34,6 @@ http://www.gnu.org/savannah-checkouts/gnu/bash/manual/bash.html#Redirections
 https://csnotes.medium.com/pipex-tutorial-42-project-4469f5dd5901
 
 
-## Subject
+## Structure
 
+https://drive.google.com/file/d/1cU3UctnHD2Mmhc1ymyeFXS8CuwxEa189/view?usp=sharing
