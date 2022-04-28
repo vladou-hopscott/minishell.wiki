@@ -59,3 +59,43 @@ The special parameters ‘*’ and ‘@’ have special meaning when in double q
 ### Documentation
 - tableau recap d'amyplant (attention pas sur que tout soit juste ni requis) : https://github.com/iciamyplant/Minishell#quotes
 - Regles d'utilisation des quotes : https://github.com/vportens/minishell#11-quote-close-quoting-rules
+
+
+
+# Shell Tokenization principle : https://pubs.opengroup.org/onlinepubs/9699919799/utilities/V3_chap02.html#tag_18_02
+
+- 2 types of parsing modes : 
+1) Ordinary token recognition
+2) Processing of heredocs ==> il faut traiter les heredocs à part dans le parsing
+
+## Token recognition
+
+1st step : the tokens are exactly those in the input, including any quoting characters ==> on ne retranche rien aux tokens dans un 1er temps
+
+### Rules
+A) If the end of input is recognized, the current token (if any) shall be delimited.
+
+B) If the previous character was used as part of an operator and the current character is not quoted and can be used with the previous characters to form an operator, it shall be used as part of that (operator) token.
+
+C) If the previous character was used as part of an operator and the current character cannot be used with the previous characters to form an operator, the operator containing the previous character shall be delimited.
+
+D) If the current character is single-quote or double-quote and it is not quoted, it shall affect quoting for subsequent characters up to the end of the quoted text. During token recognition no substitutions shall be actually performed, and the result token shall contain exactly the characters that appear in the input unmodified, including any enclosing quotes between the <quotation-mark> and the end of the quoted text. The token shall not be delimited by the end of the quoted field.
+
+E) If the current character is not quoted and can be used as the first character of a new operator, the current token (if any) shall be delimited. The current character shall be used as the beginning of the next (operator) token.
+
+F) If the current character is an unquoted <blank>, any token containing the previous character is delimited and the current character shall be discarded.
+
+G) If the previous character was part of a word, the current character shall be appended to that word.
+
+Once a token is delimited, it is categorized as required by the grammar in Shell Grammar.
+
+## Word Expansions
+This section describes the various expansions that are performed on words. Not all expansions are performed on every word, as explained in the following sections.
+
+Tilde expansions, parameter expansions, command substitutions, arithmetic expansions, and quote removals that occur within a single word expand to a single field. It is only field splitting or pathname expansion that can create multiple fields from a single word. The single exception to this rule is the expansion of the special parameter '@' within double-quotes, as described in Special Parameters.
+
+
+### STEP HEREDOCS - io_here
+
+When an io_here token has been recognized by the grammar (see Shell Grammar), one or more of the subsequent lines immediately following the next NEWLINE token form the body of one or more here-documents and shall be parsed according to the rules of Here-Document.
+
