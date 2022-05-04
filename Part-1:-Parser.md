@@ -118,6 +118,8 @@ EXCEPT : need to handle "$?" which should expand to the exit status of the most 
 ## 2.7 Redirection
 Redirection is used to open and close files for the current shell execution environment or for any command.
 
+To open files for input and output redirection, read carefully man open fct : https://man7.org/linux/man-pages/man2/open.2.html
+
 The overall format used for redirection is: `redir-op word`
 
 Open files are represented by decimal numbers starting with zero. The largest possible value is implementation-defined. These numbers are called "file descriptors". The values 0, 1, and 2 have special meaning and conventional uses and are implied by certain redirection operations; they are referred to as standard input, standard output, and standard error, respectively. Programs usually take their input from standard input, and write output on standard output. Error messages are usually written on standard error.
