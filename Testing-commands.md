@@ -12,3 +12,9 @@ Toujours verifier qu'on est bien sous bash `bash --posix` pour voir le comportem
 ## Execution
 
 - `cat | cat | ls` : dans bash on attend d'appuyer 2x sur enter
+
+## Test gestion / protection des fd
+- Avant d'utiliser un fd, verifier si il est disponible (par exemple si on bloque l'entree ou la sortie standard, il faudrait pouvoir gerer) : isatty(0); -> 0 | 1 -> errno (x2)
+- Verifier qu'on close les fd generees par les redirections et les pipes : lsof -c minishell
+
+
