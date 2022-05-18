@@ -12,3 +12,6 @@ Handle ctrl-C, ctrl-D and ctrl-\ which should behave like in bash.
 - overview of signals : https://man7.org/linux/man-pages/man7/signal.7.html
 - function signal() : http://manpagesfr.free.fr/man/man2/signal.2.html
 - fct sigaction() : http://manpagesfr.free.fr/man/man2/sigaction.2.html
+
+## ctrl-C
+See functions rl_on_new_line, rl_replace_line and rl_redisplay to ignore printing of action and display a new line
