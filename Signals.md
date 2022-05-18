@@ -15,3 +15,6 @@ Handle ctrl-C, ctrl-D and ctrl-\ which should behave like in bash.
 
 ## ctrl-C
 See functions rl_on_new_line, rl_replace_line and rl_redisplay to ignore printing of action and display a new line
+
+## ctrl-D
+ctrl-D is not a signal, it sends EOF. it has to be processed with the readline() return value https://www.man7.org/linux/man-pages/man3/readline.3.html
