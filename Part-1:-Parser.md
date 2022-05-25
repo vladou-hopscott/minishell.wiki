@@ -154,6 +154,9 @@ If no part of word is quoted, all lines of the here-document shall be expanded f
 
 ATTENTION on peut enchainer plusieurs heredocs à la suite. Il faut les traiter et les fermer les uns après les autres
 
+#### Other useful docs
+- https://tldp.org/LDP/abs/html/here-docs.html
+
 ## 2.8 Exit Status and Errors
 
 ==> il faut vraiment regarder en détail cette partie
