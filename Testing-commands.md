@@ -7,7 +7,18 @@ Toujours verifier qu'on est bien sous bash `bash --posix` pour voir le comportem
 - `export TEST="ls -la"` puis `echo $TEST`, `echo "$TEST"`, `echo "'$TEST'"`, 
 
 - `> file.txt cat`
-- Heredocs : `<< $LS cat` different from `<< "$LS" cat`
+### Heredocs : `<< $LS cat` different from `<< "$LS" cat`
+
+### dollars : $, $$
+- echo $USER$'$'
+- echo $USER'$'$
+- echo $
+- echo $$
+- echo '$'$
+- echo $''
+- echo $USER$^
+- echo 1"2$"4
+- echo $USER$*
 
 ## Execution
 
