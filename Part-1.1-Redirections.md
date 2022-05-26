@@ -41,9 +41,13 @@ ATTENTION on peut enchainer plusieurs heredocs à la suite. Il faut les traiter 
 ## Quotes and expansion
 
 ### Examples
-
-> bash-5.0$ cat << ""l
-> > $USER
-> > l
+...
+cat << l
+> lol
 > $USER
+> l
+lol
+vnafissi
+...
+
  
