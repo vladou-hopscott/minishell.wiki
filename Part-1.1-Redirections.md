@@ -24,6 +24,7 @@ If the redirection operator is "<<" the word that follows the redirection operat
 # 2.7.4 Here-Document
 The redirection operators "<<" allows redirection of subsequent lines read by the shell to the standard input (fd 0) of a command. The redirected lines are known as a "here-document".
 
+## Generic processing
 The here-document shall be treated as a single word that begins after the next <newline> and continues until there is a line containing only the delimiter and a <newline>, with no <blank> characters in between. Then the next here-document starts, if there is one. The format is as follows:
 
 <<word
@@ -34,4 +35,15 @@ If any part of word is quoted, the delimiter shall be formed by performing quote
 
 If no part of word is quoted, all lines of the here-document shall be expanded for parameter expansion. However, the double-quote character ( ' )' shall not be treated specially within a here-document, except when the double-quote appears within "$()", "``", or "${}".
 
+## Enchainer les heredocs
 ATTENTION on peut enchainer plusieurs heredocs à la suite. Il faut les traiter et les fermer les uns après les autres
+
+## Quotes and expansion
+
+### Examples
+
+`bash-5.0$ cat << ""l
+> $USER
+> l
+$USER`
+ 
