@@ -42,8 +42,42 @@ ATTENTION on peut enchainer plusieurs heredocs à la suite. Il faut les traiter 
 
 ### Examples
 
-    bash: cat << l
-    heredoc:$USER
-    heredoc:l
-    ==> vnafissi
+    bash: cat << del
+    > $USER
+    > del
+    vnafissi
  
+    bash: cat << "del"
+    > $USER
+    > del
+    $USER
+
+    bash: cat << ''del
+    > $USER
+    > del
+    $USER
+ 
+    bash: cat << del
+    > "$USER"''
+    > del
+    "vnafissi"''
+
+    bash: cat << del
+    > '$USER'"$USER"
+    > del
+    'vnafissi'"vnafissi"
+
+    bash: cat << del
+    > $USER$USER
+    > del
+    vnafissivnafissi
+
+    bash: cat << del
+    > $USER1$USER
+    > del
+    vnafissi
+
+    bash: cat << del
+    > $USERIII
+    > del
+     
