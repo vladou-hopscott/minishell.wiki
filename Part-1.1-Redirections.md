@@ -81,3 +81,12 @@ ATTENTION on peut enchainer plusieurs heredocs à la suite. Il faut les traiter 
     > $USERIII
     > del
      
+    bash: cat << $USER
+    > coucou
+    > $USER
+    coucou
+
+    bash: cat << "$USER"
+    > coucou
+    > $USER
+    coucou
