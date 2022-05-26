@@ -42,8 +42,8 @@ ATTENTION on peut enchainer plusieurs heredocs à la suite. Il faut les traiter 
 
 ### Examples
 
-> bash: cat << l
-> heredoc:$USER
-> heredoc:l
-> ==> vnafissi
+    bash: cat << l
+    heredoc:$USER
+    heredoc:l
+    ==> vnafissi
  
