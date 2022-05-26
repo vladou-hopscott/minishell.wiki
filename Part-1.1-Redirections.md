@@ -42,8 +42,8 @@ ATTENTION on peut enchainer plusieurs heredocs à la suite. Il faut les traiter 
 
 ### Examples
 
-`bash-5.0$ cat << ""l
+> bash-5.0$ cat << ""l
+> > $USER
+> > l
 > $USER
-> l
-$USER`
  
