@@ -41,13 +41,9 @@ ATTENTION on peut enchainer plusieurs heredocs à la suite. Il faut les traiter 
 ## Quotes and expansion
 
 ### Examples
-...
-cat << l
-> lol
-> $USER
-> l
-lol
-vnafissi
-...
 
+> bash: cat << l
+> heredoc:$USER
+> heredoc:l
+> ==> vnafissi
  
