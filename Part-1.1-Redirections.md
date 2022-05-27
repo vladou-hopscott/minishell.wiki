@@ -40,7 +40,7 @@ ATTENTION on peut enchainer plusieurs heredocs à la suite. Il faut les traiter 
 
 ## Quotes and expansion
 
-### Examples
+### Tests to pass
 
     bash: cat << del
     > $USER
