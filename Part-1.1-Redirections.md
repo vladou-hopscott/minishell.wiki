@@ -80,7 +80,12 @@ ATTENTION on peut enchainer plusieurs heredocs à la suite. Il faut les traiter 
     bash: cat << del
     > $USERIII
     > del
-     
+    
+    bash: cat << $USER
+    > vnafissi
+    > $USER
+    vnafissi
+
     bash: cat << $USER
     > coucou
     > $USER
@@ -90,3 +95,4 @@ ATTENTION on peut enchainer plusieurs heredocs à la suite. Il faut les traiter 
     > coucou
     > $USER
     coucou
+
