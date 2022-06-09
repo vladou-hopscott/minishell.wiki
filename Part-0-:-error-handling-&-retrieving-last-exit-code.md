@@ -1,0 +1,17 @@
+# Error handling
+
+## Useful authorized functions and mans
+- perror : https://www.man7.org/linux/man-pages/man3/perror.3.html
+- errno.h : https://www.man7.org/linux/man-pages/man3/errno.3.html
+- strerror : https://www.man7.org/linux/man-pages/man3/strerror.3.html
+
+## perror, errno & strerror or ft_putstr_fd ?
+- perror, errno & strerror are used to send to user detailed error messages if failure. 
+- Je pense qu'on peut tout simplement les remplacer par des putrst_fd (en tout cas ça sert à rien de remplacer tous les messages d'erreur de putrstr_fd par strerror et errno et perror). ça aurait été plus simple / canonique de directement utiliser les bonnes fonctions
+
+# Retrieving last exit code
+
+- Need to add a exit status error to global structure sh. This exit status error must not be wiped from a prompt to another. It must be updated if an error occurs or if execution went well. Need not to be reinitialized
+
+## $?
+During parsing, need to add special rule if `$?` is met, to expand using `sh->exit_error_status`
