@@ -15,7 +15,7 @@
 
 - Need to define an ENUM with all the different exit codes to rightly qualify exit status
 
-- Need to use this ENUM for the exit function
+- Need to use this ENUM for the exit function too
 
 ## $?
 During parsing, need to add special rule if `$?` is met, to expand using `sh->exit_error_status`
