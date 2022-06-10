@@ -13,7 +13,10 @@
 
 - Need to add a exit status error to global structure sh. This exit status error must not be wiped from a prompt to another. It must be updated if an error occurs or if execution went well. Need not to be reinitialized
 
+- Need to define an ENUM with all the different exit codes to rightly qualify exit status
+
 ## $?
 During parsing, need to add special rule if `$?` is met, to expand using `sh->exit_error_status`
 
 - good article on exit status code and use of `$?` https://www.geeksforgeeks.org/exit-status-variable-in-linux/
+- another article on the exit function : https://www.geeksforgeeks.org/exit-codes-in-c-c-with-examples/
