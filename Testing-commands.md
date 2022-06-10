@@ -7,6 +7,9 @@ Toujours verifier qu'on est bien sous bash `bash --posix` pour voir le comportem
 - `export TEST="ls -la"` puis `echo $TEST`, `echo "$TEST"`, `echo "'$TEST'"`, 
 
 - `> file.txt cat`
+
+### Redirections
+
 ### Heredocs
 
 - See list of tests to pass here : https://github.com/vladou-hopscott/minishell/wiki/Part-1.1-Redirections#tests-to-pass
@@ -36,4 +39,15 @@ Toujours verifier qu'on est bien sous bash `bash --posix` pour voir le comportem
     echo $?
     false
     echo $?
+
+    ash-5.1$ echo < >
+    bash: erreur de syntaxe près du symbole inattendu « > »
+    bash-5.1$ echo $?
+    2
+
+    bash-5.1$ echo < lol
+    bash: lol: Aucun fichier ou dossier de ce type
+    bash-5.1$ echo $?
+    1
+
     
