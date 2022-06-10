@@ -9,6 +9,9 @@
 - perror, errno & strerror are used to send to user detailed error messages if failure. 
 - Je pense qu'on peut tout simplement les remplacer par des putrst_fd (en tout cas ça sert à rien de remplacer tous les messages d'erreur de putrstr_fd par strerror et errno et perror). ça aurait été plus simple / canonique de directement utiliser les bonnes fonctions
 
+## Exit code of child process
+- https://www.geeksforgeeks.org/exit-status-child-process-linux/?ref=rp
+
 # Retrieving last exit code
 
 - Need to add a exit status error to global structure sh. This exit status error must not be wiped from a prompt to another. It must be updated if an error occurs or if execution went well. Need not to be reinitialized
