@@ -30,5 +30,10 @@ Toujours verifier qu'on est bien sous bash `bash --posix` pour voir le comportem
 - Avant d'utiliser un fd, verifier si il est disponible (par exemple si on bloque l'entree ou la sortie standard, il faudrait pouvoir gerer) : isatty(0); -> 0 | 1 -> errno (x2)
 - Verifier qu'on close les fd generees par les redirections et les pipes : lsof -c minishell
 
+## Exit status code and error handling
 
-
+    true
+    echo $?
+    false
+    echo $?
+    
