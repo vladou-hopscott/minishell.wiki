@@ -15,3 +15,5 @@
 
 ## $?
 During parsing, need to add special rule if `$?` is met, to expand using `sh->exit_error_status`
+
+https://www.geeksforgeeks.org/exit-status-variable-in-linux/
