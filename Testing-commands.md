@@ -40,14 +40,19 @@ Toujours verifier qu'on est bien sous bash `bash --posix` pour voir le comportem
     false
     echo $?
 
-    ash-5.1$ echo < >
-    bash: erreur de syntaxe près du symbole inattendu « > »
+    bash-5.1$ echo < >
+    >>bash: erreur de syntaxe près du symbole inattendu « > »
     bash-5.1$ echo $?
-    2
+    >>2
 
     bash-5.1$ echo < lol
-    bash: lol: Aucun fichier ou dossier de ce type
+    >>bash: lol: Aucun fichier ou dossier de ce type
     bash-5.1$ echo $?
-    1
+    >>1
+
+    bash-5.1$ coucou
+    >>bash: coucou : commande introuvable
+    bash-5.1$ echo $?
+    >>127
 
     
