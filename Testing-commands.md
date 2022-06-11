@@ -63,3 +63,7 @@ Toujours verifier qu'on est bien sous bash `bash --posix` pour voir le comportem
     bash-5.1$ ^C
     bash-5.1$ echo $?
     >>130
+
+    bash-5.1$  $? |echo $?
+    >>0
+    >>bash: 0 : commande introuvable
