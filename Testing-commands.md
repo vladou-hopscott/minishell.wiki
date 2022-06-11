@@ -10,6 +10,11 @@ Toujours verifier qu'on est bien sous bash `bash --posix` pour voir le comportem
 
 ### Redirections
 
+#### Test all redirections with files which 
+- Already exist
+- Do not exist
+- Files with no permission to read, write or execute
+
 ### Heredocs
 
 - See list of tests to pass here : https://github.com/vladou-hopscott/minishell/wiki/Part-1.1-Redirections#tests-to-pass
