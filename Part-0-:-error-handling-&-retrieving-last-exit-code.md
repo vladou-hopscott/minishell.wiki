@@ -12,6 +12,12 @@
 ## Exit code of child process
 - https://www.geeksforgeeks.org/exit-status-child-process-linux/?ref=rp
 
+## Why errno is useful
+
+Errno is useful for some functions to identify which problem occured, for instance for functions 
+- `open` : identify if there is a pb of file permission or file existence
+- `close`
+
 # Retrieving last exit code
 
 - Need to add a exit status error to global structure sh. This exit status error must not be wiped from a prompt to another. It must be updated if an error occurs or if execution went well. Need not to be reinitialized
