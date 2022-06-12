@@ -1,8 +1,9 @@
 ## cd
 
-- cd with only a relative or absolute path
+- For minishell subject : cd with only a relative or absolute path
+- Description of man below : https://www.man7.org/linux/man-pages/man1/cd.1p.html
 
-The cd utility shall change the working directory of the current
+       The cd utility shall change the working directory of the current
        shell execution environment (see Section 2.12, Shell Execution
        Environment) by executing the following steps in sequence. (In
        the following steps, the symbol curpath represents an
