@@ -116,8 +116,8 @@
 - STDERR : The standard error shall be used only for diagnostic messages.
 - OUTPUT FILES : None.
 - EXIT STATUS : The following exit values shall be returned:
-0 : The directory was successfully changed.
->0 : An error occurred.
+    0 : The directory was successfully changed.
+    >0 : An error occurred.
 - CONSEQUENCES OF ERRORS : The working directory shall remain unchanged.
 - APPLICATION USAGE : Since cd affects the current shell execution environment, it is always provided as a shell regular built-in. If it is called in a subshell or separate utility execution environment it does not affect the working directory of the caller's environment.
 - The user must have execute (search) permission in directory in order to change to it.
