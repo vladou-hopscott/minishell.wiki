@@ -1,14 +1,23 @@
 ## cd
 
-- For minishell subject : cd with only a relative or absolute path
+### mans and minishell instructions
 
+- For minishell subject : cd with only a relative or absolute path
 
 see mans : 
 - man chdir : https://linux.die.net/man/2/chdir
 - man path resolution : https://linux.die.net/man/7/path_resolution
+- man getcwd : https://linux.die.net/man/3/getcwd
 
+### how to proceed
+A priori il y a tout simplement à utiliser les fonctions chdir et getcwd
+- chdir interprete le path donné en argument
+- Si succès : renvoie 0 et change le current working directory
+- Si erreur : renvoie -1 et donne le type d'erreur a récupérer
+- récupérer le nouveau working directory avec getcwd
+- changer la variable env pwd ? 
 
-- Description of man below : https://www.man7.org/linux/man-pages/man1/cd.1p.html
+### Description of man below : https://www.man7.org/linux/man-pages/man1/cd.1p.html
 
        The cd utility shall change the working directory of the current
        shell execution environment (see Section 2.12, Shell Execution
