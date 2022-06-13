@@ -1,7 +1,13 @@
 ## cd
 
 - For minishell subject : cd with only a relative or absolute path
-- see man chdir : https://linux.die.net/man/2/chdir
+
+
+see mans : 
+- man chdir : https://linux.die.net/man/2/chdir
+- man path resolution : https://linux.die.net/man/7/path_resolution
+
+
 - Description of man below : https://www.man7.org/linux/man-pages/man1/cd.1p.html
 
        The cd utility shall change the working directory of the current
