@@ -32,11 +32,14 @@ Toujours verifier qu'on est bien sous bash `bash --posix` pour voir le comportem
 
 ## Execution autres fonctions
 - `ls > txt` : envoie tous les éléments de ls dans le fichier txt
+- `cat < txt`
 
 - `cat | cat | ls` : dans bash on attend d'appuyer 2x sur enter
 
 ## Builtins
 
+### cd
+- `cd ..` should work
 
 ## Test gestion / protection des fd
 - Avant d'utiliser un fd, verifier si il est disponible (par exemple si on bloque l'entree ou la sortie standard, il faudrait pouvoir gerer) : isatty(0); -> 0 | 1 -> errno (x2)
