@@ -10,7 +10,7 @@ Toujours verifier qu'on est bien sous bash `bash --posix` pour voir le comportem
 
 ### Redirections
 
-#### Test all redirections with files which 
+Test all redirections with files which 
 - Already exist
 - Do not exist
 - Files with no permission to read, write or execute
