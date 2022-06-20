@@ -15,6 +15,9 @@ Test all redirections with files which
 - Do not exist
 - Files with no permission to read, write or execute
 
+Test commands (non built in) with redirections
+- cat < Makefile 
+
 ### Heredocs
 
 - See list of tests to pass here : https://github.com/vladou-hopscott/minishell/wiki/Part-1.1-Redirections#tests-to-pass
