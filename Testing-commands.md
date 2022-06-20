@@ -16,7 +16,7 @@ Test all redirections with files which
 - Files with no permission to read, write or execute
 
 Test commands (non built in) with redirections
-- cat < Makefile 
+- `cat < Makefile` 
 
 ### Heredocs
 
