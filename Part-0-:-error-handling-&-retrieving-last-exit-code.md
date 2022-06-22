@@ -26,6 +26,13 @@ Errno is useful for some functions to identify which problem occured, for instan
 
 - Need to use this ENUM for the exit function too
 
+## Get exit status when command performed with execve failed
+
+the function waitpid enables to retrieve the exit status of a processus.
+Check those 2 links : 
+- https://linux.die.net/man/2/waitpid
+- https://www.editions-eni.fr/open/mediabook.aspx?idR=6664718b251f34a9c78443edb8575fba
+
 ## $?
 During parsing, need to add special rule if `$?` is met, to expand using `sh->exit_error_status`
 
