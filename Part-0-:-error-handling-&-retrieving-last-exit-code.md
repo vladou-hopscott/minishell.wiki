@@ -18,7 +18,7 @@ Errno is useful for some functions to identify which problem occured, for instan
 - `open` : identify if there is a pb of file permission or file existence
 - `close`
 
-# Retrieving last exit code
+# Retrieving latest Exit Status
 
 - Need to add a exit status error to global structure sh. This exit status error must not be wiped from a prompt to another. It must be updated if an error occurs or if execution went well. Need not to be reinitialized
 
