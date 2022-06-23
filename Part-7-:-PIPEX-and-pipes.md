@@ -34,3 +34,9 @@
 
 ➜  pipex git:(pipes) ✗ < infile grep H | wc -w       
 5
+
+
+
+## Interesting ressources to understand use of pipes and redirections
+
+- https://stackoverflow.com/questions/47478392/redirection-at-the-end-of-the-pipe-c-shell
