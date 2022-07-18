@@ -5,6 +5,7 @@ Toujours verifier qu'on est bien sous bash `bash --posix` pour voir le comportem
 ## Parsing
 
 - `export TEST="ls -la"` puis `echo $TEST`, `echo "$TEST"`, `echo "'$TEST'"`, 
+- `export t="ls -l"` puis `echo $t`, `$t`, `"$t"a`
 
 - `> file.txt cat`
 
