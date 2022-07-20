@@ -9,7 +9,7 @@ Toujours verifier qu'on est bien sous bash `bash --posix` pour voir le comportem
 
 - `> file.txt cat`
 
-- `export OUI="s -lA"` puis l$OUI
+- `export OUI="s -lA"` puis `l$OUI`
 
 
 ### Redirections
