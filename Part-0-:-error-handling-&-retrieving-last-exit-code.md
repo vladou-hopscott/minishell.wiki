@@ -9,7 +9,9 @@
 - perror, errno & strerror are used to send to user detailed error messages if failure. 
 - Je pense qu'on peut tout simplement les remplacer par des putrst_fd (en tout cas ça sert à rien de remplacer tous les messages d'erreur de putrstr_fd par strerror et errno et perror). ça aurait été plus simple / canonique de directement utiliser les bonnes fonctions
 
-## Exit code of child process
+## Exit code of child process
+
+- need to exit after execve if it fails : https://stackoverflow.com/questions/45350281/does-it-make-sense-to-exit0-after-a-call-to-execl
 - https://www.geeksforgeeks.org/exit-status-child-process-linux/?ref=rp
 
 ## Why errno is useful
