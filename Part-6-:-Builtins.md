@@ -139,3 +139,8 @@ A priori il y a tout simplement à utiliser les fonctions chdir et getcwd
 - CONSEQUENCES OF ERRORS : The working directory shall remain unchanged.
 - APPLICATION USAGE : Since cd affects the current shell execution environment, it is always provided as a shell regular built-in. If it is called in a subshell or separate utility execution environment it does not affect the working directory of the caller's environment.
 - The user must have execute (search) permission in directory in order to change to it.
+
+## EXPORT
+
+- Est ce qu'on doit ajouter la concatenation pour EXPORT ? https://stackoverflow.com/questions/4181703/how-to-concatenate-string-variables-in-bash
+
