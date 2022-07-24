@@ -144,3 +144,19 @@ A priori il y a tout simplement à utiliser les fonctions chdir et getcwd
 
 - Est ce qu'on doit ajouter la concatenation pour EXPORT ? https://stackoverflow.com/questions/4181703/how-to-concatenate-string-variables-in-bash
 
+## EXIT
+
+### args allowed
+- long long int in arg ok check long long max and min + overflow
+
+### error too many arguments
+- if the first argument is a numeric value AND nb args > 1 THEN
+A) print "exit"
+B) print "error too many arguments"
+C) DO NOT EXIT
+D) exit status = 1
+
+
+
+- if no number arguments, whatever the number of args then ==> EXIT and error "numeric arg needed", code exit 2
+
